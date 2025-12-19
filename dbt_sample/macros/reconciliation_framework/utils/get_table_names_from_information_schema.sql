@@ -1,0 +1,2 @@
+------------------ This Macro Will --------------------
+-- get table names from inputted schema

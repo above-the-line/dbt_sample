@@ -1,0 +1,2 @@
+------------------ This Macro Will --------------------
+-- A helper to go from ['example_1', 'example_2'] ==> example_1, exmaple_2

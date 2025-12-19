@@ -1,0 +1,3 @@
+------------------ This Macro Will --------------------
+-- Check fields to ensure columns contain unique values, no duplicates
+-- This will be a helper function

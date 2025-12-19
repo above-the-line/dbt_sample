@@ -1,0 +1,3 @@
+------------------ This Macro Will --------------------
+-- Check fields to ensure those columns only contain accepted values
+-- This will be a helper function

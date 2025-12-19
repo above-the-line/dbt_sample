@@ -1,0 +1,5 @@
+------------------ This Macro Will --------------------
+-- Check referential integrity between 2 tables
+-- Say I want to ensure that foreign keys relate to actual data
+-- In this macro I will specify 2 different tables and their parent_key, child_key and parent_table
+-- I will then ensure that there are no null values, that parent and child keys relate to actual values.

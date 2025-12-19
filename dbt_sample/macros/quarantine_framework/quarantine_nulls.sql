@@ -1,0 +1,3 @@
+------------------ This Macro Will --------------------
+-- Check fields to ensure those columns dont contain null values
+-- This will be a helper function

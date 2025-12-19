@@ -1,0 +1,4 @@
+------------------ This Macro Will --------------------
+-- Check fields to ensure those columns only contain values within a specified range
+-- For instance a boolean or a enum are indeed as expected
+-- This will be a helper function

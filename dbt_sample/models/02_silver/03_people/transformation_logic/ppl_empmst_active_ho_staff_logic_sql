@@ -1,0 +1,39 @@
+WITH head_office_ftes AS (
+    SELECT * FROM {{ ref('ppl_fte_headooffice_worday_logic')}}
+),
+
+salaries AS (
+    SELECT
+        person_id,
+        employment_offer_value
+    FROM {{ ref('chris21_employment_contract_logic')}}
+),
+
+hrs_incidents AS (
+    SELECT
+        person_id,
+        hr_notes
+),
+
+
+enployee_master AS (
+    SELECT 
+        head_office_ftes.person_id AS EmployeeId,
+        TRIM(head_office_ftes.fname) AS FirstName,
+        TRIM(head_office_ftes.lname) AS LastName,
+        CASE
+            WHEN head_office_ftes.gender = 'M' THEN 'MALE'
+            WHEN head_office_ftes.gender = 'F' THEN 'FEMALE'
+            ELSE head_office_ftes.gender
+        END AS gender,
+        salaries.employment_offer_value AS Salary,
+        incidents.hr_notes AS HrDisputesm
+    FROM head_office_ftes
+    LEFT JOIN incidents ON head_office_ftes.person_id = incidents.person_id
+    LEFT JOIN salaries ON head_office_ftes.person_id = salaries.person_id
+)
+
+
+SELECT *,
+    xxhash64(person_id, incident_id) AS key_hash
+FROM staff_incidents

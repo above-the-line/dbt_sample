@@ -1,0 +1,5 @@
+------------------ This Macro Will --------------------
+-- I want to ensure that all tables have quarantine rules, 
+-- so I will check to make sure that all raw and bronze source tables
+-- have a corresponding qt table 
+-- Record can have multiple rows per quarantine reason

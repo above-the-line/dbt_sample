@@ -1,0 +1,2 @@
+------------------ This Macro Will --------------------
+-- For an inputted schema name *that is same as source system*, list all bronze tables

@@ -1,0 +1,7 @@
+version: 1
+
+sources:
+  - name: master_data
+    catalog: "{{ env_car('ENV', 'dev') ~ '_silver' }}"
+    schema: hr
+    tables: master_data_mapping
